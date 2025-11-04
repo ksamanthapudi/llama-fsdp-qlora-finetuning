@@ -1,0 +1,95 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Build / Distribution
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+sdist/
+wheels/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Logs
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Test / Coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.pytest_cache/
+.hypothesis/
+cover/
+
+# Databases
+db.sqlite3
+db.sqlite3-journal
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter / IPython
+.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# Documentation
+docs/_build/
+site/
+
+# IDEs / Editors
+.spyderproject
+.spyproject
+.ropeproject
+.pybuilder/
+.pyre/
+.pytype/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Flask / Django
+instance/
+.webassets-cache
+local_settings.py
+
+# PyInstaller
+*.spec
+
+# SageMath
+*.sage.py
+
+# Cython debug
+cython_debug/
+
+# JetBrains / PyCharm
+.idea/
+
+# Misc
+__pypackages__/
+.pdm.toml
